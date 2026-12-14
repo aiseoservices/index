@@ -1,0 +1,36 @@
+# Kundan Parmar — AI Search Specialist & Global SEO Expert
+
+> Senior SEO Specialist and AI Search Consultant with 8+ years of hands-on experience helping growth-focused businesses and agencies across the US, UK, UAE, Europe, Southeast Asia, and Australia rank on Google Search and win citations in AI answer engines (Google AI Overviews, ChatGPT, Gemini, and Perplexity).
+
+## Core Services
+- **Technical SEO:** Crawl architecture, indexation management, Core Web Vitals optimization, raw HTML vs. rendered DOM parity, redirect hygiene, hreflang implementation, and JSON-LD structured data.
+- **Answer Engine Optimization (AEO) & Generative Engine Optimization (GEO):** 10-dimension AEO/GEO site audits, entity signal engineering, passage citability, E-E-A-T reinforcement, and AI Overview/LLM citation tracking.
+- **SEO Content Systems:** Search-intent mapping, topic clustering, localized service-page architectures (en-US, en-GB, en-AU), editorial briefs, and AI-assisted content workflows with senior human editorial review.
+- **Digital PR & Editorial Link Building:** Guest post outreach across technology, AI, SaaS, and business publications, competitor backlink gap analysis, and Google Business Profile (GBP) authority building.
+- **Analytics & UX Diagnostics:** GA4 conversion tracking, Google Search Console performance diagnostics, Looker Studio reporting, Ahrefs audits, and Microsoft Clarity heatmap/UX analysis.
+- **AI SEO Automation:** Custom Manifest V3 Chrome extensions, DevTools JavaScript audit scripts, and repeatable AI workflows that eliminate manual audit bottlenecks.
+
+## Proprietary Chrome Extensions & Open-Source Tools
+- **BeyondTen SERP & AI Tracker (Manifest V3):** Stitches Google SERP pages 2–10 in place for up to 100 organic results while tracking Google Business Profile (GBP) Top 3 Local Pack rankings, true organic positions, and AI Overview citations with CSV/Excel export.
+- **Gemini AI SEO & Visual Auditor (Manifest V3):** Side-panel browser auditor performing raw HTML vs. rendered DOM diffing, H1–H3 heading hierarchy checks, robots.txt/sitemap.xml inspection, and direct AI workflow execution.
+- **Local SERP Geo-Spoofer & Schema Kit:** Suburb-level Google SERP geolocation overrides paired with 14-point AI-citation-aligned JSON-LD schema generators (`Person`, `ProfessionalService`, `LocalBusiness`, `Article`, `FAQPage`, `Product`).
+- **Chrome DevTools SEO & AEO/GEO Scripts:** Zero-dependency browser console scripts including the **SEO Sitemap Extractor**, **Complete SEO Toolkit (25K URL Crawler)**, and **Full HTML Source SEO/AEO/GEO Audit**.
+
+## Selected Case Studies & Client Track Record (19+ Projects)
+- **Hidden Brains InfoTech (Enterprise Software · Global):** Executed a 10-dimension AEO/GEO audit (39/100 baseline score with a 6-month optimization roadmap), built a 500+ AI question library, and led global content/Digital PR across US, UK, and UAE markets.
+- **Australian Multi-Sector SEO & Local AEO/GEO:** Delivered technical SEO, localized `en-AU` service architectures, JSON-LD schema, and GBP rank tracking for **Smoky Charcoal Chicken**, **Pro Copper Recycling**, **Roadside Tows**, **Batteries R US**, **HK Calibrations**, **OzLoka / FSP Australia**, **Designer Plants**, **Designer Vertical Gardens**, **SureCare**, **Snow Flow Australia**, **Kelmatt**, **Twelve Board Store**, and **C & C Cranes**.
+- **Global B2B & Healthcare SaaS:** Technical audits and content alignment for **AssureCare**, **GoKapture**, **Quenth**, and **HireFullStackDeveloperIndia**.
+
+## Editorial Publications & Contributor Profiles (18 Placements)
+- **Published Articles:** SitePoint, SD Times, The AI Journal, Acquisition International, Silicon Valley's Journal, Outsource Accelerator, GHP News, VMblog, MEA Markets, SME News, APAC Insider, InsightJam, OurCodeWorld, and LinkedIn Pulse (`@digitalatkundan`).
+- **Contributor Profiles:** StartupNation, NASSCOM Community, Data Science Society, and WriteUp Cafe.
+
+## Pages & Resources
+- [Portfolio & Services Overview](https://digitalskundan.github.io/index/): Full breakdown of SEO/AEO/GEO services, 19 completed client projects, 18 editorial placements, interactive AI SEO Readiness Checker, and downloadable DevTools JavaScript audit scripts.
+- [LinkedIn Profile](https://www.linkedin.com/in/digitalatkundan): Professional background, experience, and SEO/AI Search updates.
+
+## Contact & Availability
+- **Location:** Ahmedabad, Gujarat, India (Serving US, UK, UAE, Europe, Southeast Asia & Australia)
+- **Email:** digitalatkundan@gmail.com
+- **Phone / WhatsApp:** +91 6351434887
+- **Engagement Models:** Consulting, 10-Dimension Site Audits, and Monthly SEO + GEO Retainers
